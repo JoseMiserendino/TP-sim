@@ -1,5 +1,5 @@
 # TP5 – Simulación "Palacio Ferreyra"
-## UTN FRBA · Ingeniería en Sistemas de Información · Simulación · 4K1 · 2026
+## UTN FRC · Ingeniería en Sistemas de Información · Simulación · 4K1 · 2026
 
 ---
 
